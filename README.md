@@ -12,11 +12,11 @@ The dataset consists of 414 rows and 8 columns and contains no missing values an
 
 **Summary of the insights after exploring the data:**
 
-The price variation between both years is not substantial. The price variation across the number of convenience store is not substantial.
+1) The price variation between both years is not substantial. The price variation across the number of convenience store is not substantial.
 
-The price increases as the number of convenience stores increases.
+2) The price increases as the number of convenience stores increases.
 
-There is no linear relationship between house age and house price. Three other variables(distance to the nearest MRT station, latitude and longitude) are related with house price.
+3) There is no linear relationship between house age and house price. Three other variables(distance to the nearest MRT station, latitude and longitude) are related with house price.
 
 ## Construct and Interpret
 
